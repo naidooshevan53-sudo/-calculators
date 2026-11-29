@@ -1,0 +1,6 @@
+{
+  "name": "Precision Mobile Calculator",
+  "description": "A feature-rich, responsive mobile and web calculator with exact decimal math, history, scientific functions, and themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
